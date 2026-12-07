@@ -35,7 +35,7 @@
   <img
     align="center"
     width="400"
-    src="profile/stats.svg" />
+    src="https://github-stats-extended.vercel.app/api?username=LuoMingxiang&theme=tokyonight&bg_color=ffffff00&show_icons=true&hide_border=true&show=reviews&hide_title=true&hide=contribs&count_private=true" />
   <!-- https://github.com/DenverCoder1/github-readme-streak-stats -->
   <img
     align="center"
@@ -46,16 +46,16 @@
   <!-- https://github.com/Ashutosh00710/github-readme-activity-graph -->
   <img
     width="800"
-    src="profile/activity-graph.svg" />
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=LuoMingxiang&theme=tokyo-night&bg_color=ffffff00&hide_border=true&area=true&custom_title=Contribution%20Graph" />
   <br />
   <!-- https://github.com/anuraghazra/github-readme-stats -->
   <img
     align="center"
-    src="profile/wakatime.svg" />
+    src="https://github-stats-extended.vercel.app/api/wakatime?username=LuoMingxiang&theme=transparent&hide_border=true&layout=compact&langs_count=22" />
   <!-- https://github.com/anuraghazra/github-readme-stats -->
   <img
     align="center"
-    src="profile/top-langs.svg" />
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=LuoMingxiang&theme=transparent&hide_border=true&layout=donut-vertical&langs_count=6" />
   <br />
   <!-- https://github.com/LelouchFR/skill-icons -->
   <img
