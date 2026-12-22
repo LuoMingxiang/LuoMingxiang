@@ -88,12 +88,25 @@
 
 <h3 align="center">Tech Stack</h3>
 
+
 <p align="center">
   <img
-    src="https://go-skill-icons.vercel.app/api/icons?i=chatgpt,js,ts,html,css,nodejs,tailwindcss,unocss,sass,vue,nuxt,react,next,zustand,pinia,prisma,nestjs,supabase,figma,md,git,au,ai,ps,pr,jquery,mysql,obsidian,githubpages,vscode,githubcopilot&perline=11"
+    src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,bun,vue,nuxtjs,react,nextjs,pinia,tailwind,sass,jquery,svg,vite,webpack,npm,pnpm,yarn,tauri,nestjs,prisma,supabase,mysql,postgres,git,github,githubactions,jenkins,vercel,powershell,vscode,md,obsidian,figma,ps,ai,au,pr&perline=10"
     alt="Tech Stack"
   />
 </p>
+
+<p align="center">
+  <img
+    src="https://img.shields.io/badge/Codex-181717?style=for-the-badge&logo=openai&logoColor=white"
+    alt="Codex"
+  />
+  <img
+    src="https://img.shields.io/badge/MCP-181717?style=for-the-badge&logo=modelcontextprotocol&logoColor=white"
+    alt="Model Context Protocol"
+  />
+</p>
+
 
 <!-- ==================== Footer ==================== -->
 
